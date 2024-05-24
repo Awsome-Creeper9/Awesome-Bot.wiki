@@ -7,4 +7,4 @@ Allows you to have the bot DM another user.
 - \<message\>: **Required**. The ``message`` value is what the bot will send to the ``user``.
 - [anonymous]: *Optional*. The ``anonymous`` value allows you to send the message anonymously (default: false).
 ## Additional Info:
-A user may request to be placed on a blacklist to prevent being messaged via this command.
+- A user may request to be placed on a blacklist to prevent being messaged via this command.

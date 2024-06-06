@@ -1,0 +1,5 @@
+# Hangman Command
+## Description:
+Allows you to play a game of hangman.
+## Syntax:
+### /hangman

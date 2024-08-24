@@ -1,5 +1,5 @@
 # Ping Command
 ## Description:
-Simply just a test command to check if the bot is responding.
+Provides the latency between sending the command and the reply.
 ## Syntax:
 ### /ping

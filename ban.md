@@ -1,6 +1,6 @@
 # Ban Command
 ## Description:
-Ban a user on a server.
+Ban a user from a server.
 ## Syntax:
 ### /ban \<user\> [reason]
 - \<user\>: **Required**. The ``user`` value is the user to be banned.

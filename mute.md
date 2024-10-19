@@ -9,4 +9,3 @@ Timeout a user on a server.
 ## Additional Info:
 - To use this command, both the bot and person executing the command need the Timeout Members permission.
 - Members with Administrator permissions cannot be timed out.
-- The user who gets muted will be able to see the reason for their timeout (if provided).

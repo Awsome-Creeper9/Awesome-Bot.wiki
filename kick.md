@@ -1,6 +1,6 @@
 # Kick Command
 ## Description:
-Kick a user on a server.
+Kick a user from a server.
 ## Syntax:
 ### /kick \<user\> [reason]
 - \<user\>: **Required**. The ``user`` value is the user to be kicked.
